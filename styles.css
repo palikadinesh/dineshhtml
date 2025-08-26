@@ -1,0 +1,77 @@
+*{
+    font-family: monospace;
+}
+body{
+    background-color: rgba(240, 255, 244, 0.82);
+    margin: 0;
+   
+}
+header{
+    color:black;
+    background-color: aquamarine;
+    height:100vh;
+}
+h1{
+    color: red;
+    font-size: 15px;
+}
+header h1{
+    color: black;
+    margin: 0;
+}
+.button{
+    height: 40px;
+    width: 140px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+ button:hover{
+    color: white;
+    background-color: black;
+ }
+ main{
+    padding: 20px;
+ }
+ 
+ section{
+    height: 100vh;
+    border: 1px solid black;
+    border-radius: 20px;
+    margin-bottom: 20px;
+ }
+.submit{
+    height: 40px;
+    width:140px;
+    color:black;
+    border: none;
+    border-radius: 10px;
+    background-color:aqua ;
+    cursor: pointer;
+}
+submit:hover{
+    background-color: rgb(73, 58, 58);
+}
+input{
+    height: 25px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+.fixedbutton{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    height: 70px;
+    width: 70px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    color: white;
+    background-color: aqua;
+}
+footer{
+    height: 125px;
+    background-color: black;
+    color: lightgray;
+}
+    
